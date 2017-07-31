@@ -5,3 +5,6 @@ Vamos a realizar la instalación del sistema operativo Raspbian en una micro SD 
 * El GNU/Linux que utilizo y va ser base de este tutorial es Ubuntu 17.04
 
 ## 1. Descargar Raspbian.
+
+Ingresamos a la pagina de descarga de raspbian en la url: https://www.raspberrypi.org/downloads/
+
