@@ -1,0 +1,7 @@
+Welcome to the Como-instalar-Raspbian-en-la-micro-SD wiki!
+
+Vamos a realizar la instalación del sistema operativo Raspbian en una micro SD desde un sistema operativo GNU/Linux y desde MS Windows, no quiero realizar ninguna discriminación entre los 2 sistemas operativos, pensando que no todos los usuarios tienen un GNU/Linux y viceversa, sin más preámbulos iniciaremos con GNU/Linux:
+
+* El GNU/Linux que utilizo y va ser base de este tutorial es Ubuntu 17.04
+
+## 1. Descargar Raspbian.
