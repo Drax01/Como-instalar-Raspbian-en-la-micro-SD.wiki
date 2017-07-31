@@ -7,4 +7,5 @@ Vamos a realizar la instalación del sistema operativo Raspbian en una micro SD 
 ## 1. Descargar Raspbian.
 
 Ingresamos a la pagina de descarga de raspbian en la url: https://www.raspberrypi.org/downloads/
+![](Como-instalar-Raspbian-en-la-micro-SD/descarga raspbian.png)
 
