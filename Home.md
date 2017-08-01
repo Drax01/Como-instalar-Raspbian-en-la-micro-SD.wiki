@@ -33,6 +33,32 @@ df -h
 
 Pero si en el caso que no sos nuevo en ubuntu y no sos muy diestro en el tema que te costaría trabajo identificar cual es el punto de montaje de tu microSD te recomiendo que antes de colocar la microSD primero ejecutes df -h, **"NO"** cierres la terminal, conecta la microSD ejecutas de nuevo el comando df -h y de esta manera comparas que linea nueva apareció en lo que te mostró en el anterior resultado con el nuevo resultado: 
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/df.png)
+si analizamos la imagen la nueva linea que aparecio es:
+
+/dev/sdc1   
+
+entonces el punto de montaje de la microSD es: "/dev/sdc1", ya una vez identificada debemos desmontarla ejecutaremos el comando:
+
+unmount /dev/sdc1
+
+ahora procedemos a realizar el volcado con la aplicación "dd"
+
+**Advertencia: el comando a utilizar es "dd" es de mucho cuidado, tenemos que estar concentrados con lo que estamos haciendo ya que cualquier parámetro mal ingresado podemos dañar nuestros archivo e incluso la instalación de nuestro sistema operativo, debemos tener presente la ruta donde esta guardada nuestra imagen: "Raspbian".
+
+En mi caso las descargas por google chrome yo las tengo con la configuración por defecto que guarda en /home/dcardona/Descargas
+
+sabiendo la ubicación de origen (/home/dcardona/Descargas/2017-07-05-raspbian-jessie-lite.img)y la ubicación de destino (/dev/sdc1) aplicamos el comando de la siguiente manera:
+
+dd if=/home/dcardona/Descargas/2017-07-05-raspbian-jessie-lite.img of=/dev/sdc1 bs=1M
+
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/grabar.png)
+Este proceso puede tomar de minutos e incluso horas, dependiendo del computador, estado de la microSD, tecnología de la microSD (Recomendable comprar microSD clase 10, son más rápidas)
+
+
+
+
+
+
 
    
 
