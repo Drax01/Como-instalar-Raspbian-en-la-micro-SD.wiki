@@ -53,7 +53,13 @@ sabiendo la ubicación de origen (/home/dcardona/Descargas/2017-07-05-raspbian-j
 dd if=/home/dcardona/Descargas/2017-07-05-raspbian-jessie-lite.img of=/dev/sdc1 bs=1M
 
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/grabar.png)
-Este proceso puede tomar de minutos e incluso horas, dependiendo del computador, estado de la microSD, tecnología de la microSD (Recomendable comprar microSD clase 10, son más rápidas)
+Este proceso puede tomar de minutos e incluso horas, dependiendo del computador, estado de la microSD, tecnología de la microSD (Recomendable comprar microSD clase 10, son más rápidas, etc, puede dar la sensación de que no estuviera realizando ningún proceso, pero lo esta haciendo, solo debemos ser pacientes, sabemos que finalizo por que vuelve aparecer de nuevo la linea para poder ingresar comandos, ya que mientras esta realizando el proceso del volcado de la imagen no podemos ingresar ningún comando por que esta realizando una tarea y nos deja por fuera de la terminal, ya finalizado expulsamos la memoria la colocamos en la raspberry, conectamos nuestra raspberry pi, iniciara la carga y el procesamiento del sistema operativo "Raspbian", el iniciara la ventana de configuración inicial, en ella solo debemos seguir los pasos que nos pide Raspbian, al finalizar la instalación ya estaremos utilizando Raspbian en nuestra Raspberry pi.
+
+## 4. Instalación desde Microsoft Windows
+
+* En este momento que se realizo este tutorial, utilizamos windows 10
+
+En windows este proceso de instalación es más simple, debemos descargar una aplicación que se llama:  
 
 
 
