@@ -59,7 +59,15 @@ Este proceso puede tomar de minutos e incluso horas, dependiendo del computador,
 
 * En este momento que se realizo este tutorial, utilizamos windows 10
 
-En windows este proceso de instalación es más simple, debemos descargar una aplicación que se llama:  
+Nota: En ambos casos (GNU/Linux y/o Windows)debemos tener descargada la imagen de Raspbian y descomprimida.
+
+En windows este proceso de instalación es más simple, debemos descargar una aplicación que se llama:  Win32DiskImager, url de descarga: https://sourceforge.net/projects/win32diskimager/
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/win32disk.png)
+abrimos la aplicación:
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/win32disk2.png)
+En el campo: **"Image File"** ubicaremos la imagen descomprimida de Raspbian, en el campo: **"Device"**: seleccionamos la letra de la unidad de la microSD y finalizamos haciendo clic en **"Write"**, la aplicación tiene una barra de progreso (Progress) que nos indicara como va el volcado de la memoria y su finalización.
+Una vez finalizado, expulsamos la microSD la colacamos en la raspberry pi y hacemos lo mismo, prendemos la raspberry pi, dejamos que realice la lectura inicial, hacemos la configuración que nos solicita y ya quedo.
+
 
 
 
