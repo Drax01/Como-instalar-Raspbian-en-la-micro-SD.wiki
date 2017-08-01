@@ -71,6 +71,59 @@ abrimos la aplicación:
 En el campo: **"Image File"** ubicaremos la imagen descomprimida de Raspbian, en el campo: **"Device"**: seleccionamos la letra de la unidad de la microSD y finalizamos haciendo clic en **"Write"**, la aplicación tiene una barra de progreso (Progress) que nos indicara como va el volcado de la memoria y su finalización.
 Una vez finalizado, expulsamos la microSD la colacamos en la raspberry pi y hacemos lo mismo, prendemos la raspberry pi, dejamos que realice la lectura inicial, hacemos la configuración que nos solicita y ya quedo.
 
+## 5. Información complementaria.
+
+Raspbian es un sistema operativo GNU/Linux optimizado para dispositivos en especial en ordenador de placa reducida (Small Board Computer, SBC), de estas placas hoy en día hay una buena variedad, con diferentes prestaciones, como por ejemplo:
+
+Raspberry pi 3
+
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/raspberrypi.jpg)
+
+fuente de la imagen: https://www.element14.com/community/community/raspberry-pi
+
+Jaguar One
+
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/Jaguar%20one2.jpg)
+
+fuente de la imagen: https://www.xataka.com/especiales/alternativas-a-la-raspberri-pi-7-modelos-de-miniordenadores-baratos-en-los-que-deberias-pensar
+
+ODROID
+
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/Odroid.jpg)
+fuente de la imagen: https://www.xataka.com/especiales/alternativas-a-la-raspberri-pi-7-modelos-de-miniordenadores-baratos-en-los-que-deberias-pensar
+
+Entre otras, Raspbian es una distribución de Ubuntu que a su vez es una distribución de Debian por tal motivo los que estan familiarizados con esta filosofía no se les será difícil ya que utiliza los mismas linea comandos, como:
+
+* Actualizar el sistema:
+sudo apt-get update
+
+* Instalación de repositorios:
+sudo apt install [nombre del repositorio]
+
+* Instalación de paquetes:
+sudo dpkg -i [nombre del paquete.deb]
+
+La instalación de Raspbian es el mismo procedimiento para:
+
+- Ubuntu mate
+- Snappy ubuntu core
+- NOOBS
+- Windows 10 IOT Core
+- OSMC
+- LibreELEC
+- Pinet
+- RISC OS
+- LAKKA
+- Retropie
+- Recalbox
+- PiPlay
+
+Entre otros.
+
+Estos sistemas operativos la mayoría basados en GNU/Linux, lógicamente menos Windows tienen un fin especificos, algunos se centran en sistemas operativos de escritorio, otros en desarrolladores y finalmente en entretenimiento como centro de multimendia o consolas de vídeo juegos (la mayoría en consolas retro).
+
+Gracias por visitar mi Wiki y espero que sea un buen aporte.
+
 
 
 
