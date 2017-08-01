@@ -27,6 +27,12 @@ Ubicamos nuestra descarga, para descomprimirla tenemos varias opciones, primera 
 La microSD que vamos a utilizar para la instalación de Raspbian debemos conectarla en nuestro computador, este proceso de pasar el sistema operativo a la microSD se llama volcado osea que el termino bien utilizado es que vamos a volcar la imagen en la microSD, una vez insertada la memoria vamos abrir la terminal, si eres usuario de GNU/linux, debes saber como se abre la terminal, sino, el atajo para abrirla es presionando al mismo tiempo las teclas: "control + Alt + T" como se muestra en la imagen:
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/teclado.jpg)
 La imagen fue extraida de la pagina "WikiHow" Url: http://es.wikihow.com/abrir-la-terminal-en-Ubuntu que por cierto quiero agregar que es una pagina bastante buena en explicaciones y tutoriales. 
+Una vez abierta la terminal debemos saber el montaje de la memoria, para esto vamos a ejecutar el comando:
+
+df -h
+
+Pero si en el caso que no sos nuevo en ubuntu y no sos muy diestro en el tema que te costaría trabajo identificar cual es el punto de montaje de tu microSD te recomiendo que antes de colocar la microSD primero ejecutes df -h, **"NO"** cierres la terminal, conecta la microSD ejecutas de nuevo el comando df -h y de esta manera comparas que linea nueva apareció en lo que te mostró en el anterior resultado con el nuevo resultado: 
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/df.png)
 
    
 
