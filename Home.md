@@ -2,7 +2,7 @@ Como instalar Raspbian en la micro SD
 
 Vamos a realizar la instalación del sistema operativo Raspbian en una micro SD desde un sistema operativo GNU/Linux y desde MS Windows, no quiero realizar ninguna discriminación entre los 2 sistemas operativos, pensando que no todos los usuarios tienen un GNU/Linux y viceversa, sin más preámbulos iniciaremos con GNU/Linux:
 
-* El GNU/Linux que utilizo y va ser base de este tutorial es Ubuntu 17.04
+* El GNU/Linux que utilizo y va ser base de este tutorial es Ubuntu 17.04 y el navegador web utilizado es google Chrome 59.0.3
 
 ## 1. Descargar Raspbian.
 
@@ -10,6 +10,8 @@ Ingresamos a la pagina de descarga de raspbian en la url: https://www.raspberryp
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/descarga%20raspbian.png)
 En mi experiencia con la Raspberry pi notamos que es un hardware no muy potente, por tal motivo Raspbian a sido cuidadosamente diseñado para que sea fluido en este tipo de hardware y si queremos sacarle más provecho recomiendo descargar la versión "Lite", realizamos clic en "Download" en la selección "RASPBIAN JESSIE LITE"
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/raspbian2.png)
+
+
 
 
 
