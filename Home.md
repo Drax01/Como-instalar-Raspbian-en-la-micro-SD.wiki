@@ -8,6 +8,8 @@ Vamos a realizar la instalación del sistema operativo Raspbian en una micro SD 
 
 Ingresamos a la pagina de descarga de raspbian en la url: https://www.raspberrypi.org/downloads/ esta es la dirección oficial de Raspberry pi en la sección de descargas, haremos clic sobre el botón de "Raspbian"
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/descarga%20raspbian.png)
+En mi experiencia con la Raspberry pi notamos que es un hardware no muy potente, por tal motivo Raspbian a sido cuidadosamente diseñado para que sea fluido en este tipo de hardware y si queremos sacarle más provecho recomiendo descargar la versión "Lite", realizamos clic en "Download" en la selección "RASPBIAN JESSIE LITE"
+![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/raspbian2.png)
 
 
 
