@@ -15,7 +15,8 @@ Guardamos la imagen en nuestro computador (laptop, desktop, etc).
 
 ## 2. Descomprimir la imagen.
 
-Ubicamos nuestra descarga, para descomprimirla tenemos varias opciones, primera opción por medio gráfico (GUI):
+Ubicamos nuestra descarga, para descomprimirla tenemos varias opciones, en este caso lo realizaremos por medio gráfico (GUI):
+
 * Ubicaremos el cursor (flecha) sobre el archivo y haremos clic derecho, al desplegarse la barra de opciones 
   haremos clic en en "extraer aquí"
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/raspbian4.png)
