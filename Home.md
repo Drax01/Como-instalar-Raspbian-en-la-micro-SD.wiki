@@ -63,7 +63,9 @@ Nota: En ambos casos (GNU/Linux y/o Windows)debemos tener descargada la imagen d
 
 En windows este proceso de instalación es más simple, debemos descargar una aplicación que se llama:  Win32DiskImager, url de descarga: https://sourceforge.net/projects/win32diskimager/
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/win32disk.png)
+
 abrimos la aplicación:
+
 ![](https://raw.githubusercontent.com/Drax01/Como-instalar-Raspbian-en-la-micro-SD/master/win32disk2.png)
 
 En el campo: **"Image File"** ubicaremos la imagen descomprimida de Raspbian, en el campo: **"Device"**: seleccionamos la letra de la unidad de la microSD y finalizamos haciendo clic en **"Write"**, la aplicación tiene una barra de progreso (Progress) que nos indicara como va el volcado de la memoria y su finalización.
