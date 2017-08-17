@@ -122,7 +122,7 @@ Entre otros.
 
 Estos sistemas operativos la mayoría basados en GNU/Linux, lógicamente menos Windows, y cada uno tienen un fin específicos, algunos se centran en sistemas operativos de escritorio, otros en desarrolladores y finalmente en entretenimiento como centro de multimedia o consolas de vídeo juegos (la mayoría en consolas retro).
 
-Gracias por visitar mi Wiki y espero que sea un buen aporte.
+Gracias por visitar mi Wiki y espero que sea de utilidad.
 
 
 
